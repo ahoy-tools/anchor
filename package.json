@@ -1,0 +1,46 @@
+{
+  "name": "@ahoy-tools/anchor",
+  "version": "0.1.0",
+  "description": "State file linter for AI agents. 0% to 100% context recovery.",
+  "main": "src/linter.js",
+  "bin": {
+    "anchor": "./bin/anchor.js"
+  },
+  "scripts": {
+    "test": "node tests/linter.test.js",
+    "lint": "node bin/anchor.js",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "ai",
+    "agents", 
+    "state",
+    "context",
+    "linter",
+    "llm",
+    "claude",
+    "gpt",
+    "recovery",
+    "context-switching"
+  ],
+  "author": "Ahoy Tools",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ahoy-tools/anchor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ahoy-tools/anchor/issues"
+  },
+  "homepage": "https://github.com/ahoy-tools/anchor#readme",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "bin/",
+    "src/", 
+    "templates/",
+    "README.md",
+    "LICENSE"
+  ]
+}
